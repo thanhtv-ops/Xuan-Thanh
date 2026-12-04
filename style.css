@@ -401,4 +401,3 @@ body.locked{overflow:hidden}
 .to{font-family:'Dancing Script',cursive;font-weight:600;font-size:clamp(26px,7.6vw,32px);color:var(--green-deep);margin:14px 0 2px}
 .date-tag.second{margin-top:22px}
 .date-big.alt{font-size:clamp(26px,8vw,34px)!important;margin-bottom:0}
-.cv-date{letter-spacing:.06em!important}
